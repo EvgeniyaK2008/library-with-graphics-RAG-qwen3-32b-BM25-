@@ -1,0 +1,9 @@
+pymupdf
+pytesseract
+Pillow
+sentence-transformers
+faiss-cpu
+ollama
+rank-bm25
+numpy
+tqdm

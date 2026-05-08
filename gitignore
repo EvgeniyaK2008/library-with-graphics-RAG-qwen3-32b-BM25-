@@ -1,0 +1,5 @@
+index.pkl
+pdf_cache/
+*.pdf
+__pycache__/
+.env
